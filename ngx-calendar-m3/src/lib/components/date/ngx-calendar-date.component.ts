@@ -1,5 +1,4 @@
 import { Component, EventEmitter, HostBinding, Input, OnChanges, OnInit, Output, SimpleChanges } from '@angular/core';
-import { animate, style, transition, trigger } from '@angular/animations';
 
 import { MatIconButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
@@ -13,14 +12,9 @@ import { INgxCalendarDate } from '../../ngx-calendar.interface';
     imports: [MatIconButton, MatIcon],
     templateUrl: './ngx-calendar-date.component.html',
     styleUrl: './ngx-calendar-date.component.scss',
-    animations: [
-        trigger('month', [
-            transition(':enter', [style({ height: '*', opacity: 0 }), animate('150ms', style({ height: '*', opacity: 1 }))]),
-        ]),
-    ],
 })
 export class NgxCalendarDateComponent implements OnInit, OnChanges {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3-date';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3-date';
 
     @Input({ required: false }) value?: Date;
     @Input({ required: false }) minDate?: 'NOW' | Date;

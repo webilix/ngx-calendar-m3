@@ -17,7 +17,7 @@ import { NgxCalendarDateComponent } from '../date/ngx-calendar-date.component';
     styleUrl: './ngx-calendar-moment.component.scss',
 })
 export class NgxCalendarMomentComponent implements OnInit, OnChanges {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3-moment';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3-moment';
 
     @Input({ required: false }) value?: Date;
     @Input({ required: false }) minDate?: 'NOW' | Date;

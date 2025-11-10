@@ -16,9 +16,9 @@ import { INgxCalendarDay } from './ngx-calendar-day.interface';
     styleUrl: './ngx-calendar-day.component.scss',
 })
 export class NgxCalendarDayComponent implements OnInit {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3';
-    @HostBinding('style.--ngx-calendar-m3-width') cssWidth = '';
-    @HostBinding('style.--ngx-calendar-m3-height') cssHeight = '';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3';
+    @HostBinding('style.--ngx-calendar-m3-width') protected cssWidth = '';
+    @HostBinding('style.--ngx-calendar-m3-height') protected cssHeight = '';
 
     @Input({ required: false }) width?: string;
     @Input({ required: false }) height: string = '40px';

@@ -14,7 +14,7 @@ import { INgxCalendarMonth } from '../../ngx-calendar.interface';
     styleUrl: './ngx-calendar-month.component.scss',
 })
 export class NgxCalendarMonthComponent implements OnInit, OnChanges {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3-month';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3-month';
 
     @Input({ required: false }) value?: Date | { from: Date; to: Date };
     @Input({ required: false }) minDate?: 'NOW' | Date;

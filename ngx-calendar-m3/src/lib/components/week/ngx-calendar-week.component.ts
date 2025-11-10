@@ -1,5 +1,4 @@
 import { Component, EventEmitter, HostBinding, Input, OnChanges, OnInit, Output, SimpleChanges } from '@angular/core';
-import { animate, style, transition, trigger } from '@angular/animations';
 
 import { MatIconButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
@@ -14,14 +13,9 @@ import { INgxCalendarWeek } from '../../ngx-calendar.interface';
     imports: [MatIconButton, MatIcon],
     templateUrl: './ngx-calendar-week.component.html',
     styleUrl: './ngx-calendar-week.component.scss',
-    animations: [
-        trigger('month', [
-            transition(':enter', [style({ height: '*', opacity: 0 }), animate('150ms', style({ height: '*', opacity: 1 }))]),
-        ]),
-    ],
 })
 export class NgxCalendarWeekComponent implements OnInit, OnChanges {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3-week';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3-week';
 
     @Input({ required: false }) value?: Date | { from: Date; to: Date };
     @Input({ required: false }) minDate?: 'NOW' | Date;

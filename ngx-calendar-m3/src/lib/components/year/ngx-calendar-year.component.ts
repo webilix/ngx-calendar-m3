@@ -14,7 +14,7 @@ import { INgxCalendarYear } from '../../ngx-calendar.interface';
     styleUrl: './ngx-calendar-year.component.scss',
 })
 export class NgxCalendarYearComponent implements OnInit, OnChanges {
-    @HostBinding('className') private className: string = 'ngx-calendar-m3-year';
+    @HostBinding('className') protected className: string = 'ngx-calendar-m3-year';
 
     @Input({ required: false }) value?: Date | { from: Date; to: Date };
     @Input({ required: false }) minDate?: 'NOW' | Date;
