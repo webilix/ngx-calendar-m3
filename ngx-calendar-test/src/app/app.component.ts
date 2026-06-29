@@ -1,4 +1,4 @@
-import { Component, OnInit, RendererFactory2 } from '@angular/core';
+import { Component, OnInit, RendererFactory2, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
 import { MatIcon } from '@angular/material/icon';
@@ -10,6 +10,7 @@ type ColorMode = 'LIGHT' | 'DARK';
     host: { '(window:keydown)': 'onKeydown($event)' },
     imports: [RouterOutlet, MatIcon],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss',
 })
 export class AppComponent implements OnInit {

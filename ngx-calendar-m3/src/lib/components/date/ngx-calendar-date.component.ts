@@ -1,4 +1,14 @@
-import { Component, EventEmitter, HostBinding, Input, OnChanges, OnInit, Output, SimpleChanges } from '@angular/core';
+import {
+    Component,
+    EventEmitter,
+    HostBinding,
+    Input,
+    OnChanges,
+    OnInit,
+    Output,
+    SimpleChanges,
+    ChangeDetectionStrategy,
+} from '@angular/core';
 
 import { MatIconButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
@@ -11,6 +21,7 @@ import { INgxCalendarDate } from '../../ngx-calendar.interface';
     selector: 'ngx-calendar-date',
     imports: [MatIconButton, MatIcon],
     templateUrl: './ngx-calendar-date.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ngx-calendar-date.component.scss',
 })
 export class NgxCalendarDateComponent implements OnInit, OnChanges {

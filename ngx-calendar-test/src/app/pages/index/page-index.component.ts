@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { MatButton } from '@angular/material/button';
 
@@ -37,6 +37,7 @@ type Container = 'DIALOG' | 'BOTTOMSHEET';
         NgxHelperDatePipe,
     ],
     templateUrl: './page-index.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './page-index.component.scss',
 })
 export class PageIndexComponent {

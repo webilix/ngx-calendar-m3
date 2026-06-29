@@ -1,4 +1,4 @@
-import { Component, EventEmitter, HostBinding, Input, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, HostBinding, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 
 import { MatIconButton } from '@angular/material/button';
@@ -13,6 +13,7 @@ import { INgxCalendarDay } from './ngx-calendar-day.interface';
     selector: 'ngx-calendar-day',
     imports: [MatIcon, MatIconButton],
     templateUrl: './ngx-calendar-day.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ngx-calendar-day.component.scss',
 })
 export class NgxCalendarDayComponent implements OnInit {
@@ -42,7 +43,10 @@ export class NgxCalendarDayComponent implements OnInit {
 
     private jalali = JalaliDateTime();
 
-    constructor(private readonly activatedRoute: ActivatedRoute, private readonly router: Router) {}
+    constructor(
+        private readonly activatedRoute: ActivatedRoute,
+        private readonly router: Router,
+    ) {}
 
     ngOnInit(): void {
         this.cssWidth = this.width || '100%';

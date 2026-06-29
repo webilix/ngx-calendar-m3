@@ -1,4 +1,14 @@
-import { Component, EventEmitter, HostBinding, Input, OnChanges, OnInit, Output, SimpleChanges } from '@angular/core';
+import {
+    Component,
+    EventEmitter,
+    HostBinding,
+    Input,
+    OnChanges,
+    OnInit,
+    Output,
+    SimpleChanges,
+    ChangeDetectionStrategy,
+} from '@angular/core';
 
 import { MatButton } from '@angular/material/button';
 import { MatMenuModule } from '@angular/material/menu';
@@ -14,6 +24,7 @@ import { NgxCalendarDateComponent } from '../date/ngx-calendar-date.component';
     selector: 'ngx-calendar-moment',
     imports: [MatButton, MatMenuModule, NgxHelperDatePipe, NgxCalendarDateComponent],
     templateUrl: './ngx-calendar-moment.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ngx-calendar-moment.component.scss',
 })
 export class NgxCalendarMomentComponent implements OnInit, OnChanges {

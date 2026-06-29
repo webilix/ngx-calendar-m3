@@ -1,46 +1,47 @@
 @switch (data.calendar) {
-<!-- MOMENT -->
-@case ('MOMENT') {
-<ngx-calendar-moment
-    [value]="data.container.value?.from"
-    [minDate]="data.container.minDate"
-    [maxDate]="data.container.maxDate"
-    (onChange)="closeContainer($event)"
-></ngx-calendar-moment>
+    <!-- MOMENT -->
+    @case ('MOMENT') {
+        <ngx-calendar-moment
+            [value]="$safeNavigationMigration(data.container.value?.from)"
+            [minDate]="data.container.minDate"
+            [maxDate]="data.container.maxDate"
+            (onChange)="closeContainer($event)"
+        ></ngx-calendar-moment>
+    }
+    <!-- DATE -->
+    @case ('DATE') {
+        <ngx-calendar-date
+            [value]="$safeNavigationMigration(data.container.value?.from)"
+            [minDate]="data.container.minDate"
+            [maxDate]="data.container.maxDate"
+            (onChange)="closeContainer($event)"
+        ></ngx-calendar-date>
+    }
+    <!-- WEEK -->
+    @case ('WEEK') {
+        <ngx-calendar-week
+            [value]="data.container.value"
+            [minDate]="data.container.minDate"
+            [maxDate]="data.container.maxDate"
+            (onChange)="closeContainer($event)"
+        ></ngx-calendar-week>
+    }
+    <!-- MONTH -->
+    @case ('MONTH') {
+        <ngx-calendar-month
+            [value]="data.container.value"
+            [minDate]="data.container.minDate"
+            [maxDate]="data.container.maxDate"
+            (onChange)="closeContainer($event)"
+        ></ngx-calendar-month>
+    }
+    <!-- YEAR -->
+    @case ('YEAR') {
+        <ngx-calendar-year
+            [value]="data.container.value"
+            [minDate]="data.container.minDate"
+            [maxDate]="data.container.maxDate"
+            (onChange)="closeContainer($event)"
+        ></ngx-calendar-year>
+    }
 }
-<!-- DATE -->
-@case ('DATE') {
-<ngx-calendar-date
-    [value]="data.container.value?.from"
-    [minDate]="data.container.minDate"
-    [maxDate]="data.container.maxDate"
-    (onChange)="closeContainer($event)"
-></ngx-calendar-date>
-}
-<!-- WEEK -->
-@case ('WEEK') {
-<ngx-calendar-week
-    [value]="data.container.value"
-    [minDate]="data.container.minDate"
-    [maxDate]="data.container.maxDate"
-    (onChange)="closeContainer($event)"
-></ngx-calendar-week>
-}
-<!-- MONTH -->
-@case ('MONTH') {
-<ngx-calendar-month
-    [value]="data.container.value"
-    [minDate]="data.container.minDate"
-    [maxDate]="data.container.maxDate"
-    (onChange)="closeContainer($event)"
-></ngx-calendar-month>
-}
-<!-- YEAR -->
-@case ('YEAR') {
-<ngx-calendar-year
-    [value]="data.container.value"
-    [minDate]="data.container.minDate"
-    [maxDate]="data.container.maxDate"
-    (onChange)="closeContainer($event)"
-></ngx-calendar-year>
-} }

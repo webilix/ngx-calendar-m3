@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 
 import { NGX_HELPER_CONTAINER_CLOSE, NGX_HELPER_CONTAINER_DATA } from '@webilix/ngx-helper-m3';
 
@@ -23,6 +23,7 @@ import { IContainer } from '../container.interface';
         NgxCalendarYearComponent,
     ],
     templateUrl: './bottom-sheet.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './bottom-sheet.component.scss',
 })
 export class BottomSheetComponent<R> {

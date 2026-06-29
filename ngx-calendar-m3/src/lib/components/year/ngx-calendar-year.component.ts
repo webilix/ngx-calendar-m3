@@ -1,4 +1,14 @@
-import { Component, EventEmitter, HostBinding, Input, OnChanges, OnInit, Output, SimpleChanges } from '@angular/core';
+import {
+    Component,
+    EventEmitter,
+    HostBinding,
+    Input,
+    OnChanges,
+    OnInit,
+    Output,
+    SimpleChanges,
+    ChangeDetectionStrategy,
+} from '@angular/core';
 
 import { MatIconButton } from '@angular/material/button';
 import { MatIcon } from '@angular/material/icon';
@@ -11,6 +21,7 @@ import { INgxCalendarYear } from '../../ngx-calendar.interface';
     selector: 'ngx-calendar-year',
     imports: [MatIconButton, MatIcon],
     templateUrl: './ngx-calendar-year.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ngx-calendar-year.component.scss',
 })
 export class NgxCalendarYearComponent implements OnInit, OnChanges {

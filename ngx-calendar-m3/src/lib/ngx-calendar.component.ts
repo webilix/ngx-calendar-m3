@@ -1,4 +1,4 @@
-import { Component, EventEmitter, HostBinding, Input, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, HostBinding, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 
 import { MatIconButton } from '@angular/material/button';
@@ -22,6 +22,7 @@ import { NgxCalendarService } from './ngx-calendar.service';
     selector: 'ngx-calendar',
     imports: [MatIconButton, MatIcon, MatMenuModule],
     templateUrl: './ngx-calendar.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ngx-calendar.component.scss',
 })
 export class NgxCalendarComponent implements OnInit {
