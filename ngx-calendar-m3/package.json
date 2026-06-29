@@ -27,7 +27,7 @@
         "@angular/material": ">=22.0.2",
         "@webilix/helper-library": ">=6.1.7",
         "@webilix/jalali-date-time": ">=2.0.9",
-        "@webilix/ngx-helper-m3": ">=0.0.52"
+        "@webilix/ngx-helper-m3": ">=0.0.56"
     },
     "dependencies": {
         "tslib": "^2.3.0"
