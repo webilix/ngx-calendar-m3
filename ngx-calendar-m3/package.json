@@ -2,6 +2,9 @@
     "name": "@webilix/ngx-calendar-m3",
     "version": "0.0.34",
     "author": "Ali Amirnezhad",
+    "exports": {
+        ".": "./src/public-api.ts"
+    },
     "description": "Jalali calendar components for Angular and Material 3",
     "repository": {
         "type": "git",
@@ -22,15 +25,12 @@
     },
     "homepage": "https://github.com/webilix/ngx-calendar-m3#readme",
     "peerDependencies": {
-        "@angular/common": ">=22.2.3",
-        "@angular/core": ">=22.2.3",
-        "@angular/material": ">=22.2.3",
+        "@angular/common": ">=22.3.4",
+        "@angular/core": ">=22.3.4",
+        "@angular/material": ">=22.3.5",
         "@webilix/helper-library": ">=6.2.1",
         "@webilix/jalali-date-time": ">=2.0.11",
         "@webilix/ngx-helper-m3": ">=0.0.69"
-    },
-    "dependencies": {
-        "tslib": "^2.3.0"
     },
     "sideEffects": false
 }

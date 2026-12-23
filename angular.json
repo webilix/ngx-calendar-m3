@@ -7,15 +7,19 @@
             "projectType": "library",
             "schematics": { "@schematics/angular:component": { "style": "scss" } },
             "root": "ngx-calendar-m3",
-            "sourceRoot": "ngx-calendar-m3/src",
+            "sourceRoot": "ngx-calendar-m3",
             "prefix": "lib",
             "architect": {
                 "build": {
-                    "builder": "@angular/build:ng-packagr",
-                    "options": { "project": "ngx-calendar-m3/ng-package.json" },
+                    "builder": "@angular/build:library",
+                    "options": {
+                        "tsConfig": "ngx-calendar-m3/tsconfig.lib.json",
+                        "outputPath": "dist/ngx-calendar-m3",
+                        "assets": ["ngx-calendar-m3/ngx-calendar-m3.css"]
+                    },
                     "configurations": {
                         "production": { "tsConfig": "ngx-calendar-m3/tsconfig.lib.prod.json" },
-                        "development": { "tsConfig": "ngx-calendar-m3/tsconfig.lib.json" }
+                        "development": { "compilationMode": "full" }
                     },
                     "defaultConfiguration": "production"
                 },
